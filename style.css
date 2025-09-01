@@ -1,0 +1,325 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  font-family: sans-serif;
+}
+
+.wrapper {
+  background-color: #e7eeee;
+}
+
+.header {
+  height: 20vh;
+  width: 100%;
+  padding: 10vh 10vw 0 6vw;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.header img {
+  width: 3vw;
+}
+.header h1 {
+  font-size: 1rem;
+  font-weight: 300;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero {
+  padding: 1rem 5rem 5rem 5rem;
+  height: 80%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 5rem;
+}
+.hero-img {
+  width: 50%;
+}
+
+.hero-img img {
+  height: 75vh;
+  width: 40vw;
+}
+
+.hero-text {
+  padding-top: 10%;
+  width: 50%;
+  height: 100%;
+}
+.hero-text {
+}
+.hero-inner-text {
+  font-family: Arial;
+  font-size: 5.7rem;
+}
+.hero-inner-text p {
+  font-weight: 700;
+}
+
+.bg-img {
+  height: 100vh;
+  background-image: url(./images/image2.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 0 20px;
+  position: relative;
+}
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+.bg-img-text {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  z-index: 1;
+  width: 800px;
+  color: white;
+  text-align: center;
+}
+.bg-img-text h2 {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  font-weight: 360;
+}
+
+.bg-img-text p {
+  font-size: 3.7rem;
+  font-weight: 360;
+  line-height: 1;
+  word-spacing: -0.1rem;
+}
+.service {
+  margin-top: 5rem;
+  padding: 5rem;
+  height: 80%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+}
+
+.img-column {
+  width: 50%;
+}
+
+.img-column img {
+  height: 65vh;
+  width: 45vw;
+}
+
+.text-column {
+  flex: 1 1 500px;
+}
+
+.text-column h1 {
+  font-size: 3rem;
+  font-weight: 750;
+  margin-bottom: 2rem;
+}
+
+.text-column p.lead {
+  font-size: 2.2rem;
+  font-weight: 50;
+  margin-bottom: 1.5rem;
+}
+
+.text-column p.description {
+  font-size: 1.4rem;
+  line-height: 1.6;
+  margin-top: 5rem;
+}
+
+.service-item {
+  margin: 0rem 5rem 5rem 0rem;
+  display: flex;
+  justify-content: space-around;
+}
+.service-list {
+  font-size: 1.5vw;
+  padding: 1rem;
+  font-weight: 600;
+}
+.service-list li {
+  margin-bottom: 12px;
+}
+.featured-work {
+  background-color: #000;
+  color: white;
+  padding: 3rem 5rem 5rem 5rem;
+}
+.text-section {
+  max-width: 600px;
+  margin: 4rem;
+}
+.text-section h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.text-section p {
+  font-size: 1.8rem;
+  line-height: 1.6;
+  font-weight: 50;
+}
+.image-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.image-gallery img {
+  width: 400px;
+  height: 350px;
+  object-fit: cover;
+}
+
+.press-section {
+  padding: 60px 1rem;
+  text-align: center;
+  background-color: #f9f9f4;
+}
+.press-header h1 {
+  padding: 5rem 6rem;
+  text-align: left;
+
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin: 3rem 0rem;
+  color: #111;
+}
+.press-logos {
+  padding: 0rem 0.2rem 3rem 1rem;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columns */
+  gap: 4rem;
+}
+.review {
+  background-color: #000;
+  color: #fff;
+  padding: 50px 20px;
+  margin: 0 auto;
+}
+.title {
+  padding: 1rem;
+  font-size: 3.5rem;
+  color: white;
+  font-weight: 700;
+  margin: 3rem;
+}
+
+.testimonials {
+  margin: 3rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background-color: #e7eeee;
+  color: #000;
+  border-radius: 0.1rem;
+  padding: 4rem;
+  flex: 1 1 30%;
+  min-width: 280px;
+  box-sizing: border-box;
+}
+
+.card p {
+  font-size: 1.3rem;
+  line-height: 1.6;
+  font-weight: lighter;
+}
+.author {
+  display: flex;
+  align-items: center;
+  margin-top: 4rem;
+}
+
+.author img {
+  width: 6rem;
+  height: 6rem;
+  border-radius: 50%;
+  margin-right: 2rem;
+}
+
+.author-info {
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 32px;
+  }
+
+  .testimonials {
+    flex-direction: column;
+  }
+}
+.contact-info {
+  display: flex;
+  flex-wrap: wrap;
+  height: 100vh;
+  background-color: #fff;
+  padding: 5rem;
+}
+.cont-text {
+  flex: 1 1 400px;
+}
+.cont-text h1 {
+  font-size: 3.7em;
+  margin: 0.1rem 2rem 8rem 2rem;
+  color: #000;
+}
+.cont-text p {
+  margin: 2rem;
+  line-height: 1.5;
+  font-size: 1.58em;
+  color: #000;
+}
+.cont-text strong {
+  display: block;
+  font-weight: 750;
+}
+.image-section {
+  flex: 1 1 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.image-section img {
+  margin-right: 5rem;
+  width: 100%;
+  border-radius: 2px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    padding: 20px;
+  }
+  .text-section,
+  .image-section {
+    padding: 10px 0;
+  }
+}
